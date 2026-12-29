@@ -107,9 +107,9 @@ I'm a **Systems Development student at ETEC Uirapuru** and an aspiring **Full St
 
 [**View project**](https://github.com/Sistema-Estoque-Bomboniere/cinedesk)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 
 <br>

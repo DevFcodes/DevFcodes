@@ -89,7 +89,7 @@ I'm a **Systems Development student at ETEC Uirapuru** and an aspiring **Full St
 
 <strong>Cinema management system</strong> developed as an academic project, focused on system functionality and data management.
 
-<code>Java</code> <code>MySQL</code>
+<code>Java</code> <code>Swing</code> <code>JDBC</code> <code>MySQL</code>
 
 <a href="https://github.com/Sistema-Estoque-Bomboniere/cinedesk"><strong>View project</strong></a>
 

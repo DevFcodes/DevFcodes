@@ -46,43 +46,58 @@ I'm a **Systems Development student at ETEC Uirapuru** and an aspiring **Full St
 
 ## Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Cadastro Aluno GUI
+<h3>Cadastro Aluno GUI</h3>
 
-**Student registration system** with a complete CRUD workflow, GUI development and data persistence.
+<strong>Student registration system</strong> with a complete CRUD workflow, GUI development and data persistence.
 
-`Java` `Swing` `MySQL` `JDBC`
+<code>Java</code> <code>Swing</code> <code>MySQL</code> <code>JDBC</code>
 
-[**View project**](https://github.com/DS-CODIGO-JAVA/CadastroAlunoGUI)
+<a href="https://github.com/DS-CODIGO-JAVA/CadastroAlunoGUI"><strong>View project</strong></a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### NutriTrack
+<h3>NutriTrack</h3>
 
-**Nutrition management system** (in development) focused on data management and health tracking features.
+<strong>Nutrition management system</strong> (in development) focused on data management and health tracking features.
 
-`Java` `Maven` `SQLite`
+<code>Java</code> <code>Maven</code> <code>SQLite</code>
 
-[**View project**](https://github.com/DevFcodes/NutriTrackCF)
+<a href="https://github.com/DevFcodes/NutriTrackCF"><strong>View project</strong></a>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### App Delivery
+<h3>App Delivery</h3>
 
-**Android application** exploring mobile development and interface design.
+<strong>Android application</strong> exploring mobile development and interface design.
 
-`Java` `XML` `Android Studio`
+<code>Java</code> <code>XML</code> <code>Android Studio</code>
 
-[**View project**](https://github.com/DS-CODIGO-JAVA/App-delivery001)
+<a href="https://github.com/DS-CODIGO-JAVA/App-delivery001"><strong>View project</strong></a>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
+
+<h3>CineDesk</h3>
+
+<strong>Cinema management system</strong> developed as an academic project, focused on system functionality and data management.
+
+<strong>Academic result: MB (Muito Bom)</strong>
+
+<code>Java</code> <code>MySQL</code>
+
+<a href="https://github.com/Sistema-Estoque-Bomboniere/cinedesk"><strong>View project</strong></a>
+
+</td>
+</tr>
+</table>
 
 ### CineDesk
 
